@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F6F3EE"/>
+  <ellipse cx="200" cy="348" rx="95" ry="11" fill="#E3DDD4"/>
+  <!-- Poplin shirt sleeves & body -->
+  <path d="M148 76L90 108L64 236L104 248L124 148V326C150 338 250 338 276 326V148L296 248L336 236L310 108L252 76L228 66C212 78 188 78 172 66L148 76Z" fill="#FFFFFF" stroke="#3E362E" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Collar -->
+  <path d="M172 66L200 104L162 114L148 76L172 66Z" fill="#F4F0EA" stroke="#3E362E" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M228 66L200 104L238 114L252 76L228 66Z" fill="#F4F0EA" stroke="#3E362E" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Placket & buttons -->
+  <line x1="200" y1="104" x2="200" y2="332" stroke="#D8D0C5" stroke-width="2"/>
+  <circle cx="200" cy="134" r="3" fill="#7C5D43"/>
+  <circle cx="200" cy="172" r="3" fill="#7C5D43"/>
+  <circle cx="200" cy="210" r="3" fill="#7C5D43"/>
+  <circle cx="200" cy="248" r="3" fill="#7C5D43"/>
+  <circle cx="200" cy="286" r="3" fill="#7C5D43"/>
+  <!-- Chest pocket -->
+  <path d="M222 146H258V184C258 189 254 193 249 193H231C226 193 222 189 222 184V146Z" fill="#FAF8F5" stroke="#CFC6B8" stroke-width="2"/>
+  <!-- Cuffs -->
+  <path d="M68 220L107 232" stroke="#3E362E" stroke-width="2"/>
+  <path d="M332 220L293 232" stroke="#3E362E" stroke-width="2"/>
+</svg>

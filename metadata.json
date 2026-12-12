@@ -1,0 +1,8 @@
+{
+  "name": "سیمرا",
+  "description": "پیش‌نمایش فروشگاه اینترنتی سیمرا—فروش آنلاین محصولات با تمرکز پیشنهادی بر پوشاک زنانه",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

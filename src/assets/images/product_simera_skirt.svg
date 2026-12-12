@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F6F3EE"/>
+  <ellipse cx="200" cy="346" rx="108" ry="12" fill="#E3DDD4"/>
+  <!-- Pleated midi skirt -->
+  <path d="M142 74H258L310 326C255 340 145 340 90 326L142 74Z" fill="#5A4636" stroke="#2B221B" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Waistband -->
+  <rect x="140" y="66" width="120" height="20" rx="4" fill="#463528" stroke="#2B221B" stroke-width="2.5"/>
+  <!-- Pleat lines -->
+  <path d="M156 86L122 330" stroke="#7C634E" stroke-width="2" stroke-linecap="round"/>
+  <path d="M178 86L160 334" stroke="#7C634E" stroke-width="2" stroke-linecap="round"/>
+  <path d="M200 86V336" stroke="#7C634E" stroke-width="2" stroke-linecap="round"/>
+  <path d="M222 86L240 334" stroke="#7C634E" stroke-width="2" stroke-linecap="round"/>
+  <path d="M244 86L278 330" stroke="#7C634E" stroke-width="2" stroke-linecap="round"/>
+</svg>

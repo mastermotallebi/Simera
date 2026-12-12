@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F6F3EE"/>
+  <ellipse cx="200" cy="346" rx="105" ry="12" fill="#E3DDD4"/>
+  <!-- Silk scarf square angled fold -->
+  <g transform="translate(200 198) rotate(-14)">
+    <rect x="-112" y="-112" width="224" height="224" rx="12" fill="#EFE8DD" stroke="#3E362E" stroke-width="2.5"/>
+    <rect x="-96" y="-96" width="192" height="192" rx="6" fill="#FAF8F5" stroke="#7C5D43" stroke-width="3"/>
+    <rect x="-78" y="-78" width="156" height="156" rx="4" stroke="#C5B6A2" stroke-width="1.5"/>
+    <!-- Architectural minimalist motif -->
+    <circle cx="0" cy="0" r="46" stroke="#7C5D43" stroke-width="2.5" fill="#EFE8DD"/>
+    <path d="M-46 0H46M0 -46V46" stroke="#3E362E" stroke-width="1.5" opacity="0.5"/>
+    <circle cx="0" cy="0" r="18" fill="#7C5D43"/>
+    <circle cx="0" cy="0" r="7" fill="#FAF8F5"/>
+    <!-- Corner accents -->
+    <circle cx="-62" cy="-62" r="5" fill="#3E362E"/>
+    <circle cx="62" cy="-62" r="5" fill="#3E362E"/>
+    <circle cx="-62" cy="62" r="5" fill="#3E362E"/>
+    <circle cx="62" cy="62" r="5" fill="#3E362E"/>
+  </g>
+</svg>

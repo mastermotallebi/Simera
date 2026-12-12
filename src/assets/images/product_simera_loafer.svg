@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F6F3EE"/>
+  <ellipse cx="200" cy="316" rx="124" ry="14" fill="#E3DDD4"/>
+  <!-- Back shoe (subtle offset) -->
+  <path d="M88 228C96 196 128 176 164 176L212 192C236 200 282 224 294 244C302 256 296 268 278 270H94C84 270 82 252 88 228Z" fill="#5A4636" stroke="#2B221B" stroke-width="2.5" opacity="0.55"/>
+  <!-- Front penny loafer -->
+  <path d="M82 248C90 206 128 184 166 184L216 204C244 214 298 238 314 260C324 274 316 290 294 292H90C76 292 74 274 82 248Z" fill="#463226" stroke="#1F1712" stroke-width="2.8" stroke-linejoin="round"/>
+  <!-- Sole & heel -->
+  <path d="M78 288H312C312 296 306 302 294 302H154V296H132V304H84C78 304 76 296 78 288Z" fill="#231B16"/>
+  <!-- Penny strap detail -->
+  <path d="M168 202C186 208 202 222 208 242L186 250C178 232 164 218 148 212L168 202Z" fill="#7C5D43" stroke="#1F1712" stroke-width="2"/>
+  <ellipse cx="180" cy="226" rx="8" ry="4" transform="rotate(35 180 226)" fill="#EFE8DD"/>
+  <!-- Stitching accent -->
+  <path d="M214 218C242 228 276 244 296 260" stroke="#A68B73" stroke-width="1.8" stroke-dasharray="4 4" stroke-linecap="round"/>
+</svg>
